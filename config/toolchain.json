@@ -1,0 +1,11 @@
+{
+  "compilers": "~/ps2-compilers",
+  "cc": "ee-gcc2.96/bin/ee-gcc",
+  "as": "ee-gcc2.9-991111/ee/bin/as",
+  "cflags": "-O0 -g -G8 -fno-common",
+  "asflags": "-g -G8",
+  "_floats": "workaround: stands in for an unidentified compiler release that rounds float constants; see tools/cc.sh",
+  "floats": "nearest",
+  "loops": "9",
+  "encoding": "cp932"
+}
